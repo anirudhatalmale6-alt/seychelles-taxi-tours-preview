@@ -4,411 +4,380 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Seychelles Taxi Tours – Homepage design preview</title>
+<title>Seychelles Taxi Touring – Homepage preview v2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ocean:#0b4f5c; --ocean-d:#073640; --lagoon:#1aa6a0; --sand:#fbf5ea; --sand-d:#f1e6d2;
-  --coral:#ff6b3d; --coral-d:#e8531f; --palm:#2f7d4f; --ink:#13262b; --muted:#5b6f73; --white:#fff;
-  --r:18px; --shadow:0 18px 40px -18px rgba(7,54,64,.35);
+  --teal:#0e5a63; --teal-d:#0a4048; --teal-l:#0f8a8f; --aqua:#16b3b8; --yellow:#ffd21f; --yellow-d:#f2b800;
+  --red:#e30a17; --mint:#e4f6f1; --ink:#13262b; --muted:#4f6468; --white:#fff; --shadow:0 14px 34px -16px rgba(10,64,72,.45);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6;font-size:17px}
-img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{width:min(1180px,92%);margin:auto}
-h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.15;font-weight:700}
-h2{font-size:clamp(1.9rem,3.6vw,2.7rem);color:var(--ocean-d)}
-.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700;color:var(--lagoon)}
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;transition:.2s}
-.btn-book{background:var(--coral);color:#fff;box-shadow:0 10px 24px -10px rgba(255,107,61,.8)}
-.btn-book:hover{background:var(--coral-d);transform:translateY(-2px)}
-.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.6);backdrop-filter:blur(6px)}
-.btn-ghost:hover{background:rgba(255,255,255,.25)}
-.btn-wa{background:#25d366;color:#fff}
+body{font-family:"Barlow",system-ui,sans-serif;color:var(--ink);background:#f3fafb;line-height:1.5;font-size:16px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1440px,96%);margin:auto}
+.cond{font-family:"Barlow Semi Condensed",sans-serif}
+.script{font-family:"Kaushan Script",cursive;font-weight:400}
+svg.i{width:20px;height:20px;fill:currentColor;flex:none}
 
-/* preview ribbon */
-.ribbon{background:var(--ink);color:#d9e6e8;font-size:.82rem;text-align:center;padding:.45rem 1rem}
+.ribbon{background:#13262b;color:#cfe0e2;font-size:.8rem;text-align:center;padding:.35rem 1rem}
+
+/* top bar */
+.topbar{background:var(--teal-d);color:#fff;font-size:.95rem}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:44px}
+.topbar .tag{font-family:"Kaushan Script";font-size:1.15rem}
+.tb-mid{display:flex;align-items:center;gap:1rem;font-family:"Barlow Semi Condensed";font-weight:600}
+.tb-mid a{display:flex;align-items:center;gap:.4rem}
+.tb-mid .sep{opacity:.4}
+.follow{display:flex;align-items:center;gap:.45rem;font-family:"Barlow Semi Condensed";font-weight:600}
+.sicon{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.sicon svg{width:16px;height:16px;fill:#fff}
+.s-fb{background:#1877f2}.s-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.s-yt{background:#ff0000}.s-ta{background:#34e0a1}.s-ta svg{fill:#000}.s-wa{background:#25d366}
 
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(251,245,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--sand-d)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:1rem}
-.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
-.logo-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--lagoon),var(--ocean));display:grid;place-items:center;color:#fff;font-family:Fraunces;font-weight:700;font-size:1.1rem}
-.logo b{font-family:Fraunces;font-size:1.15rem;color:var(--ocean-d);display:block;line-height:1.1}
-.logo small{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
-.menu{display:flex;gap:1.4rem;list-style:none;font-weight:500;font-size:.95rem}
-.menu a{text-decoration:none;color:var(--ink)}
-.menu a:hover{color:var(--lagoon)}
-.nav-right{display:flex;align-items:center;gap:.7rem}
-.lang{font-size:.85rem;font-weight:700;color:var(--ocean);text-decoration:none;border:1.5px solid var(--sand-d);padding:.35rem .7rem;border-radius:999px}
-.burger{display:none;background:none;border:0;font-size:1.6rem;color:var(--ocean-d);cursor:pointer}
+header{background:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:84px}
+.logo{display:flex;align-items:center;gap:.5rem;line-height:.9}
+.logo svg{width:70px;height:62px}
+.logo .l1{font-family:"Kaushan Script";font-size:2.1rem;color:var(--teal-d)}
+.logo .l2{font-family:"Barlow Semi Condensed";font-weight:700;font-size:1.45rem;letter-spacing:.02em;color:var(--teal-d);display:block;margin-top:.15rem}
+.menu{display:flex;align-items:center;gap:1.15rem;list-style:none;font-family:"Barlow Semi Condensed";font-weight:600;font-size:1.05rem}
+.menu li{position:relative}
+.menu a{display:flex;align-items:center;gap:.3rem;padding:.4rem 0}
+.menu a.active{color:var(--teal-l);border-bottom:3px solid var(--teal-l)}
+.menu .dd::after{content:"▾";font-size:.75rem}
+.menu .sub{display:none;position:absolute;top:100%;left:-12px;background:#fff;box-shadow:var(--shadow);border-radius:10px;padding:.5rem 0;min-width:220px;list-style:none;font-weight:500}
+.menu .sub a{padding:.45rem 1rem}
+.menu .sub a:hover{background:var(--mint)}
+.menu li:hover .sub{display:block}
+.flag{width:26px;height:18px;border-radius:2px;flex:none}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:"Barlow Semi Condensed";font-weight:700;border-radius:999px;transition:.2s;cursor:pointer;border:0}
+.btn-teal{background:var(--teal-l);color:#fff;padding:.8rem 1.5rem;font-size:1.2rem}
+.btn-teal:hover{background:var(--teal)}
+.btn-yellow{background:var(--yellow);color:var(--teal-d);padding:.75rem 1.6rem;font-size:1.25rem;box-shadow:0 10px 24px -10px rgba(242,184,0,.9)}
+.btn-yellow:hover{background:var(--yellow-d)}
+.btn-red{background:var(--red);color:#fff;padding:.7rem 1.4rem;font-size:1.15rem}
+.btn-green{background:#1ea866;color:#fff;padding:.6rem 1.1rem;font-size:1.05rem;line-height:1.1}
+.btn-ig{background:linear-gradient(90deg,#f9a03a,#ee2a7b,#8a3ab9);color:#fff;padding:.7rem 1.4rem;font-size:1.15rem}
+.burger{display:none;background:none;border:0;font-size:1.8rem;color:var(--teal-d);cursor:pointer}
 
 /* hero */
-.hero{position:relative;min-height:calc(100vh - 110px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:url(img/hero.jpg) center/cover no-repeat;transform:scale(1.04)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,54,64,.15) 0%,rgba(7,54,64,.35) 45%,rgba(7,54,64,.88) 100%)}
-.hero .wrap{position:relative;z-index:2;padding:7rem 0 4.5rem}
-.hero .eyebrow{color:#9ff0e6}
-.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);max-width:15ch;margin:.6rem 0 1rem}
-.hero p.lead{font-size:1.2rem;max-width:52ch;opacity:.95}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
-.quick{margin-top:2.6rem;background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--r);padding:1.1rem;display:grid;grid-template-columns:1.2fr 1.2fr 1fr auto;gap:.8rem;box-shadow:var(--shadow);max-width:980px}
-.quick label{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--muted);display:block;margin-bottom:.2rem}
-.quick select,.quick input{width:100%;border:1.5px solid var(--sand-d);border-radius:12px;padding:.7rem .8rem;font:inherit;font-size:.95rem;background:#fff}
-.quick .btn{align-self:end;height:48px}
+.hero{position:relative;height:clamp(440px,48vw,560px);overflow:hidden;color:#fff}
+.hero .bg{position:absolute;inset:0;background:url(img/hero3.jpg) center 60%/cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,58,70,.78) 0%,rgba(6,58,70,.45) 38%,rgba(6,58,70,0) 65%)}
+.hero .wrap{position:relative;z-index:2;padding-top:2.6rem}
+.hero h1{font-size:clamp(3rem,6.2vw,5.6rem);line-height:1.05;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.hero h1 span{color:var(--yellow);display:inline-block;padding-left:1.2em;position:relative}
+.hero h1 span::after{content:"";position:absolute;left:1.2em;right:0;bottom:.02em;height:5px;border-radius:5px;background:var(--yellow);transform:rotate(-2deg)}
+.hero .subline{font-family:"Barlow Semi Condensed";font-weight:600;font-size:clamp(1.3rem,2.2vw,1.85rem);margin:1rem 0 1.3rem;text-shadow:0 2px 10px rgba(0,0,0,.4)}
 
-/* trust strip */
-.trust{background:var(--ocean-d);color:#cfe7e9}
-.trust .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:1.2rem 0;font-size:.95rem}
-.trust span{display:flex;align-items:center;gap:.5rem}
-.trust b{color:#fff}
+/* icon bar */
+.iconbar{position:relative;z-index:5;margin-top:-62px}
+.iconbar ul{list-style:none;background:#fff;border-radius:20px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(7,1fr);overflow:hidden}
+.iconbar li a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;padding:1rem .5rem;font-family:"Barlow Semi Condensed";font-weight:600;font-size:1.05rem;color:var(--teal-d);text-align:center;line-height:1.1;height:100%;border-right:1px solid #e1ecee}
+.iconbar li:last-child a{border-right:0}
+.iconbar li a:hover,.iconbar li a.on{background:#e6f7f8}
+.iconbar svg{width:34px;height:34px;fill:var(--teal-l)}
 
-section{padding:5.5rem 0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.6rem;flex-wrap:wrap}
-.head p{max-width:48ch;color:var(--muted)}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem;margin:1.4rem auto 1.2rem}
+.card{position:relative;border-radius:16px;overflow:hidden;min-height:225px;box-shadow:var(--shadow);background:#0a4048 center/cover;display:flex;align-items:flex-end;color:#fff;transition:.25s}
+.card:hover{transform:translateY(-5px)}
+.card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(5,30,36,.88) 100%)}
+.card .txt{position:relative;padding:1rem;width:100%;display:flex;align-items:flex-end;justify-content:space-between;gap:.6rem}
+.card h3{font-family:"Barlow Semi Condensed";font-weight:700;font-size:1.55rem;line-height:1.1}
+.card p{font-size:1rem;line-height:1.2;opacity:.95;margin-top:.2rem}
+.arrow{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--teal-d);display:grid;place-items:center;flex:none;font-weight:700;font-size:1.1rem}
+.card.app{background:linear-gradient(160deg,#eefaf6,#d6f1ea);color:var(--teal-d);align-items:stretch}
+.card.app::before{display:none}
+.app-in{position:relative;padding:1rem;display:flex;flex-direction:column;justify-content:space-between;width:100%}
+.app-in .t{display:flex;align-items:center;gap:.4rem}
+.app-in .t svg{width:46px;height:40px}
+.app-in .t b{font-family:"Kaushan Script";font-size:1.55rem;font-weight:400;line-height:1}
+.app-in p{font-family:"Barlow Semi Condensed";font-weight:600;font-size:1.15rem;line-height:1.15;max-width:7.5em;margin:.4rem 0}
+.phone{position:absolute;right:10px;bottom:58px;width:50px;height:96px;border-radius:12px;background:#13262b;padding:4px;transform:rotate(8deg);box-shadow:0 10px 18px -8px rgba(0,0,0,.5)}
+.phone div{width:100%;height:100%;border-radius:9px;background:linear-gradient(170deg,#bfe9f0 0%,#e7f6e9 55%,#c7ecd8 100%);position:relative;overflow:hidden}
+.phone div::before{content:"";position:absolute;left:12px;top:18px;width:30px;height:62px;border:2.5px solid var(--red);border-left:0;border-bottom:0;border-radius:0 18px 0 0}
+.phone div::after{content:"";position:absolute;left:8px;bottom:22px;width:10px;height:10px;border-radius:50%;background:var(--teal-l);box-shadow:30px -64px 0 var(--red)}
 
-/* services */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
-.card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.25s}
-.card:hover{transform:translateY(-6px)}
-.card .ph{aspect-ratio:16/10;background-size:cover;background-position:center;position:relative}
-.tag{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);color:var(--ocean-d);font-size:.75rem;font-weight:700;padding:.3rem .7rem;border-radius:999px}
-.card .body{padding:1.4rem 1.4rem 1.6rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
-.card h3{font-size:1.4rem;color:var(--ocean-d)}
-.card p{color:var(--muted);font-size:.97rem;flex:1}
-.card .links{display:flex;justify-content:space-between;align-items:center;margin-top:.4rem}
-.more{font-weight:700;color:var(--lagoon);text-decoration:none}
-.mini-book{font-weight:700;color:var(--coral);text-decoration:none;font-size:.95rem}
-.card.wide{grid-column:span 2;flex-direction:row}
-.card.wide .ph{aspect-ratio:auto;flex:1;min-height:260px}
-.card.wide .body{flex:1}
-.tr{background:linear-gradient(135deg,#e30a17,#b30812);color:#fff}
-.tr h3,.tr p{color:#fff}
-.tr .more{color:#fff}
+/* panels */
+.panels{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:1rem;margin-bottom:1.6rem}
+.panel{border-radius:18px;box-shadow:var(--shadow);padding:1.3rem 1.4rem;position:relative;overflow:hidden;min-height:190px}
+.p-lug{background:linear-gradient(120deg,#d9f3f6,#eefafb);display:grid;grid-template-columns:150px 1fr;gap:1rem;align-items:center}
+.p-lug .img{height:100%;min-height:160px;border-radius:12px;background:url(img/luggage.jpg) center/cover}
+.p-lug h3{font-family:"Kaushan Script";font-weight:400;color:var(--teal-d);font-size:1.9rem;line-height:1.1}
+.p-lug p{font-size:1.02rem;margin:.4rem 0 .6rem;font-weight:500}
+.p-lug ul{list-style:none;font-size:.95rem;display:grid;gap:.15rem}
+.p-lug li{display:flex;align-items:center;gap:.4rem}
+.p-lug li::before{content:"✓";width:17px;height:17px;border-radius:50%;background:#1ea866;color:#fff;font-size:.7rem;display:grid;place-items:center;font-weight:700}
+.p-lug .row{display:flex;justify-content:space-between;align-items:flex-end;gap:.6rem;flex-wrap:wrap}
+.p-ig{background:linear-gradient(120deg,#fff 0%,#fdeef5 100%);display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:center}
+.ig-head{display:flex;gap:.7rem;align-items:center}
+.ig-logo{width:58px;height:58px;border-radius:16px;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%);display:grid;place-items:center;flex:none}
+.ig-logo svg{width:34px;height:34px;fill:#fff}
+.ig-head b{font-family:"Barlow Semi Condensed";font-size:1.35rem;line-height:1.15;display:block}
+.p-ig p{margin:.7rem 0 1rem;font-weight:500}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.ig-grid div{aspect-ratio:1;border-radius:6px;background:center/cover}
+.p-tr{background:linear-gradient(120deg,#fff 0%,#fde3e5 100%)}
+.p-tr .h{display:flex;align-items:center;gap:.7rem}
+.p-tr .flag{width:58px;height:40px;border-radius:5px}
+.p-tr h3{font-family:"Kaushan Script";font-weight:400;color:var(--red);font-size:1.7rem;line-height:1.1}
+.p-tr p{font-family:"Barlow Semi Condensed";font-weight:600;font-size:1.4rem;line-height:1.2;margin:.8rem 0 1rem}
+.p-tr .h,.p-tr p,.p-tr .btn{position:relative;z-index:1}
+.p-tr{padding-right:33%}
+.p-tr .pic{position:absolute;top:0;right:0;bottom:0;width:34%;background:url(img/aerial-int.jpg) center/cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 35%);mask-image:linear-gradient(90deg,transparent 0,#000 35%)}
 
-/* tours */
-.tours{background:var(--white)}
-.tour-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
-.tour{border:1.5px solid var(--sand-d);border-radius:var(--r);padding:1.4rem;background:var(--sand);display:flex;flex-direction:column;gap:.5rem}
-.tour .dur{font-size:.8rem;font-weight:700;color:var(--palm);text-transform:uppercase;letter-spacing:.08em}
-.tour h3{font-size:1.2rem;color:var(--ocean-d)}
-.tour ul{list-style:none;color:var(--muted);font-size:.92rem;flex:1}
-.tour li::before{content:"✓ ";color:var(--lagoon);font-weight:700}
-.tour .from{font-size:.85rem;color:var(--muted)}
-.tour .from b{font-size:1.25rem;color:var(--ink)}
-
-/* why */
-.why{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
-.why-img{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5;background:url(img/tea.jpg) center 20%/cover}
-.points{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2rem}
-.pt{background:#fff;border-radius:16px;padding:1.2rem;box-shadow:0 10px 24px -18px rgba(7,54,64,.4)}
-.pt i{font-style:normal;font-size:1.6rem}
-.pt h4{margin:.3rem 0 .2rem;color:var(--ocean-d)}
-.pt p{font-size:.92rem;color:var(--muted)}
-
-/* luggage */
-.lug{background:linear-gradient(120deg,var(--ocean),var(--ocean-d));color:#fff;border-radius:30px;padding:3.2rem;display:grid;grid-template-columns:1fr 1.1fr;gap:3rem}
-.lug h2{color:#fff}
-.lug p{opacity:.9}
-.form{background:#fff;color:var(--ink);border-radius:20px;padding:1.6rem;display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
-.form .full{grid-column:1/-1}
-.form label{font-size:.78rem;font-weight:700;color:var(--muted)}
-.form input,.form select,.form textarea{width:100%;border:1.5px solid var(--sand-d);border-radius:10px;padding:.65rem .75rem;font:inherit;font-size:.95rem}
-.form textarea{min-height:80px;resize:vertical}
-
-/* reviews */
-.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.rev{background:#fff;border-radius:var(--r);padding:1.5rem;box-shadow:var(--shadow)}
-.stars{color:#f5b400;letter-spacing:.1em}
-.rev p{margin:.6rem 0 1rem;color:var(--muted);font-style:italic}
-.rev small{font-weight:700}
-.note{font-size:.82rem;color:var(--muted);margin-top:1rem;text-align:center}
-
-/* insta */
-.insta{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem;margin-top:2rem}
-.insta div{aspect-ratio:1;border-radius:12px;background-size:cover;background-position:center}
-
-/* contact */
-.contact{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:stretch}
-.cbox{background:#fff;border-radius:var(--r);padding:2rem;box-shadow:var(--shadow)}
-.cbox ul{list-style:none;display:grid;gap:.8rem;margin:1.2rem 0 1.6rem}
-.cbox li{display:flex;gap:.7rem;align-items:center}
-.map{border-radius:var(--r);overflow:hidden;min-height:340px;box-shadow:var(--shadow)}
-.map iframe{width:100%;height:100%;border:0;min-height:340px}
+/* extra */
+.extra{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:2.2rem}
+.rev{background:#fff;border-radius:16px;padding:1.2rem 1.3rem;box-shadow:var(--shadow)}
+.rev .stars{color:#f5b400;letter-spacing:.1em}
+.rev p{font-style:italic;color:var(--muted);margin:.4rem 0 .6rem}
+.rev small{font-weight:600}
+.sec-title{display:flex;justify-content:space-between;align-items:end;margin:2.2rem 0 1rem;gap:1rem;flex-wrap:wrap}
+.sec-title h2{font-family:"Kaushan Script";font-weight:400;color:var(--teal-d);font-size:2.2rem}
 
 /* footer */
-footer{background:var(--ink);color:#b7c7ca;padding:3.5rem 0 6rem;margin-top:5rem}
-.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
-footer h4{color:#fff;margin-bottom:.8rem;font-family:Fraunces}
-footer ul{list-style:none;display:grid;gap:.4rem;font-size:.95rem}
-footer a{text-decoration:none}
-footer a:hover{color:#fff}
-.socials{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
-.socials a{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center}
-.socials a:hover{background:var(--lagoon)}
-.socials svg{width:20px;height:20px;fill:#fff}
-.credits{font-size:.75rem;margin-top:2.4rem;opacity:.7}
+footer{background:var(--teal-d);color:#e2f0f1;margin-top:1rem;position:relative;overflow:hidden}
+.f1{display:flex;align-items:center;gap:1.6rem;flex-wrap:wrap;padding:1.4rem 0 .6rem}
+.f1 .logo .l1,.f1 .logo .l2{color:#fff}
+.flinks{display:flex;flex-wrap:wrap;gap:.3rem .1rem;font-family:"Barlow Semi Condensed";font-weight:600;flex:1}
+.flinks a:not(:last-child)::after{content:"|";margin:0 .5rem;opacity:.5}
+.flinks a:hover{color:var(--yellow)}
+.fmeta{display:flex;gap:1.2rem;align-items:center;font-family:"Barlow Semi Condensed";font-weight:600;flex-wrap:wrap}
+.fmeta span{display:flex;align-items:center;gap:.35rem}
+.fsoc{display:flex;gap:.45rem}
+.fsoc .sicon{width:38px;height:38px}.fsoc .sicon svg{width:19px;height:19px}
+.ftag{display:flex;align-items:center;gap:1.2rem;padding:.4rem 0 1.4rem}
+.ftag::before,.ftag::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.35)}
+.ftag span{font-family:"Kaushan Script";font-size:clamp(1.3rem,2.4vw,2rem)}
+.credits{font-size:.72rem;opacity:.6;padding:0 0 4.5rem;max-width:1100px}
 
-/* floating */
-.wa-float{position:fixed;right:20px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(0,0,0,.4);z-index:60}
-.wa-float svg{width:32px;height:32px;fill:#fff}
+.wa-float{position:fixed;right:18px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.45);z-index:60}
+.wa-float svg{width:30px;height:30px;fill:#fff}
 .mbar{display:none}
 
-@media (max-width:980px){
+@media (max-width:1280px){
+  .menu{gap:.8rem;font-size:.97rem}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .panels{grid-template-columns:1fr 1fr}
+  .p-tr{grid-column:1/-1}
+}
+@media (max-width:1100px){
   .menu{display:none}
   .burger{display:block}
-  .menu.open{display:flex;flex-direction:column;position:absolute;top:74px;left:0;right:0;background:var(--sand);padding:1.2rem 4%;border-bottom:1px solid var(--sand-d)}
-  .quick{grid-template-columns:1fr 1fr}
-  .quick .btn{grid-column:1/-1}
-  .grid{grid-template-columns:1fr 1fr}
-  .card.wide{grid-column:span 2}
-  .tour-list{grid-template-columns:1fr 1fr}
-  .why,.lug,.contact{grid-template-columns:1fr}
-  .why-img{aspect-ratio:16/10}
-  .revs{grid-template-columns:1fr}
-  .fgrid{grid-template-columns:1fr 1fr}
-  .insta{grid-template-columns:repeat(3,1fr)}
+  .menu.open{display:flex;flex-direction:column;align-items:flex-start;position:absolute;top:84px;left:0;right:0;background:#fff;padding:1rem 4%;box-shadow:var(--shadow)}
+  .menu.open .sub{position:static;box-shadow:none;display:block;padding:0 0 0 1rem}
+  .tb-mid .em{display:none}
+  .iconbar ul{grid-template-columns:repeat(4,1fr)}
+  .iconbar li:nth-child(n+5){display:none}
 }
-@media (max-width:640px){
-  body{font-size:16px}
-  .nav-right .btn-book{display:none}
-  .quick{grid-template-columns:1fr}
-  .grid,.tour-list,.points{grid-template-columns:1fr}
-  .card.wide{grid-column:auto;flex-direction:column}
-  .card.wide .ph{min-height:200px}
-  .lug{padding:1.6rem}
-  .form{grid-template-columns:1fr}
-  section{padding:4rem 0}
-  .hero::before{background-position:35% 70%}
-  .hero .wrap{padding:3.5rem 0 2.5rem}
-  .hero-ctas .btn{flex:1 1 100%;justify-content:center}
-  .fgrid{grid-template-columns:1fr}
-  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:.6rem;gap:.6rem}
-  .mbar a{flex:1;justify-content:center}
+@media (max-width:760px){
+  .phone{display:none}
+  .app-in p{max-width:none}
+  .p-tr{padding-right:1.4rem;padding-bottom:9rem}
+  .p-tr .pic{top:auto;left:0;width:auto;height:8rem;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 40%);mask-image:linear-gradient(180deg,transparent 0,#000 40%)}
+  .topbar .tag,.follow span{display:none}
+  .tb-mid{gap:.6rem;font-size:.9rem}
+  .tb-mid .sep{display:none}
+  .nav{height:72px}
+  .logo svg{width:52px;height:46px}.logo .l1{font-size:1.65rem}.logo .l2{font-size:1.1rem}
+  .nav .btn-teal{display:none}
+  .menu.open{top:72px}
+  .hero{height:auto;min-height:440px}
+  .hero::after{background:linear-gradient(180deg,rgba(6,58,70,.75) 0%,rgba(6,58,70,.35) 70%,rgba(6,58,70,.2) 100%)}
+  .hero .wrap{padding:2rem 0 5.5rem}
+  .hero .btn-yellow{font-size:1.1rem}
+  .iconbar{margin-top:-48px}
+  .iconbar li a{font-size:.9rem;padding:.8rem .2rem}
+  .iconbar svg{width:28px;height:28px}
+  .cards{grid-template-columns:1fr 1fr;gap:.7rem}
+  .card{min-height:190px}
+  .card h3{font-size:1.2rem}.card p{font-size:.88rem}
+  .arrow{width:30px;height:30px}
+  .panels,.extra{grid-template-columns:1fr}
+  .p-lug{grid-template-columns:1fr}
+  .p-lug .img{min-height:150px}
+  .p-ig{grid-template-columns:1fr}
+  .flinks{flex-basis:100%}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);padding:.55rem;gap:.55rem}
+  .mbar a{flex:1;justify-content:center;font-size:1.1rem;padding:.75rem}
   .wa-float{display:none}
 }
 </style>
 </head>
 <body>
 
-<div class="ribbon">Design preview for Seychelles Taxi Tours — sample text and stock photos, to be replaced with your own content</div>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7c-.1-1.6-.4-3-1.6-4.3S17.6 1.1 16 1C14.4.9 9.6.9 8 1 6.4 1.1 5 1.4 3.7 2.7S2.1 5.4 2 7c-.1 1.6-.1 6.4 0 8 .1 1.6.4 3 1.6 4.3S6.4 20.9 8 21c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.3-1.6s1.5-2.7 1.6-4.3c.1-1.7.1-6.4 0-8.1z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8V6c0-.9.6-1 1-1h3V1h-4c-3.3 0-4 2.4-4 4v3H7v4h3v11h4V12h3.4l.6-4h-4z"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"/></symbol>
+    <symbol id="i-ta" viewBox="0 0 24 24"><path d="M12 6c-2.4 0-4.8.6-6.8 1.9H1.5l1.5 1.7A4.8 4.8 0 0 0 6.9 18a4.8 4.8 0 0 0 3.4-1.4L12 18.5l1.7-1.9A4.8 4.8 0 1 0 21 9.6l1.5-1.7h-3.7C16.8 6.6 14.4 6 12 6zM6.9 16.2a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm10.2 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM6.9 11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zm10.2 0a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.6 15.6 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.4 1.1-2.8 1.9-4zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3zm.8 2h3a15.6 15.6 0 0 0 1.3 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.4 6.7 8 8zm4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.4-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4z"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+    <symbol id="i-palm" viewBox="0 0 24 24"><path d="M12.8 9.6c2.4-.5 5 .3 7.2 2.4-1.9-.5-3.6-.4-5 .2 1.1 1 1.8 2.4 2 4.1-1.4-1.4-2.8-2.2-4.1-2.5L13 22h-2l.6-8.4c-1.4.1-2.9.8-4.4 2 .4-1.6 1.2-2.8 2.4-3.7-1.4-.7-3.2-.9-5.2-.6 2.4-1.9 5.1-2.4 7.4-1.6C10.7 7.8 9.5 7 7.8 6.6c2.4-.4 4.4.3 5.6 1.8.9-1.5 2.4-2.4 4.4-2.6-1.6 1-2.6 2.3-3 3.8z"/></symbol>
+    <symbol id="i-ship" viewBox="0 0 24 24"><path d="M3 18c1.5 0 2.7-.6 3.5-1.4.8.8 2 1.4 3.5 1.4s2.7-.6 3.5-1.4c.8.8 2 1.4 3.5 1.4s2.7-.6 3.5-1.4V19c-.8.6-2 1-3.5 1s-2.7-.5-3.5-1.2c-.8.7-2 1.2-3.5 1.2s-2.7-.5-3.5-1.2C5.7 19.5 4.5 20 3 20v-2zm-.5-3L1 11h3V7h3V4h6v3h4l4 4h2l-2.5 4c-1 .6-1.8.9-2.5.9-1 0-2-.5-2.8-1.4-.8.9-1.9 1.4-3.2 1.4s-2.4-.5-3.2-1.4C8 15.4 7 15.9 6 15.9c-1.3 0-2.5-.4-3.5-.9zM6 11h10V9H6v2z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M9 3h6a1 1 0 0 1 1 1v2h3a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3V4a1 1 0 0 1 1-1zm1 3h4V5h-4v1zM7 8v12h2V8H7zm8 0v12h2V8h-2z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3z"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 2 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></symbol>
+    <symbol id="i-head" viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h2v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h3v1h-6v2h6a2 2 0 0 0 2-2v-9a9 9 0 0 0-9-9z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14v11zM7 11h2v2H7v-2zm4 0h2v2h-2v-2zm4 0h2v2h-2v-2zm-8 4h2v2H7v-2zm4 0h2v2h-2v-2z"/></symbol>
+    <symbol id="flag-tr" viewBox="0 0 30 20"><rect width="30" height="20" fill="#e30a17"/><circle cx="11" cy="10" r="5" fill="#fff"/><circle cx="12.3" cy="10" r="4" fill="#e30a17"/><path fill="#fff" d="m16.2 10 4.5-1.5-2.8 3.8V7.7l2.8 3.8z"/></symbol>
+    <symbol id="logo-palm" viewBox="0 0 80 70">
+      <path d="M4 56c14-9 38-11 72-2-22-3-46-1-72 9z" fill="#16b3b8"/>
+      <path d="M10 62c18-6 40-6 64 0-24-3-44-2-64 3z" fill="#0e5a63"/>
+      <circle cx="54" cy="44" r="12" fill="#ffd21f"/>
+      <path d="M36 52c1-14 0-26-4-36l3-1c4 10 5 23 4 37z" fill="#7a4a1f"/>
+      <path d="M33 16c-6-8-17-9-27-3 9-2 16 0 21 6-7-1-14 2-19 9 7-4 14-5 21-3-2 4-3 9-1 14 2-6 4-10 7-13 1 5 5 9 10 11-3-5-4-9-4-13 7 0 13 3 17 8-2-8-8-13-16-14 6-3 13-3 19 0-6-6-15-7-22-4 1-5 5-9 11-11-8 0-14 4-17 9z" fill="#2fa64a"/>
+    </symbol>
+  </defs>
+</svg>
 
-<header>
-  <div class="wrap nav">
-    <a class="logo" href="#">
-      <span class="logo-mark">ST</span>
-      <span><b>Seychelles Taxi Tours</b><small>Mahé · Seychelles</small></span>
-    </a>
-    <ul class="menu" id="menu">
-      <li><a href="#services">Airport Transfers</a></li>
-      <li><a href="#tours">Mahé Tours</a></li>
-      <li><a href="#services">Cruise Excursions</a></li>
-      <li><a href="#luggage">Luggage Transfer</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <div class="nav-right">
-      <a class="lang" href="#turkce" title="Türkçe turlar">TR</a>
-      <a class="btn btn-book" href="#book">BOOK NOW</a>
-      <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
-    </div>
-  </div>
-</header>
+<div class="ribbon">Preview v2 based on your design. Photos are free stock images and will be replaced with your own. <a href="v1.html" style="text-decoration:underline">See v1</a></div>
 
-<section class="hero" id="book">
+<div class="topbar">
   <div class="wrap">
-    <span class="eyebrow">Licensed taxi · Mahé, Seychelles</span>
-    <h1>Your island ride, from runway to paradise.</h1>
-    <p class="lead">Airport transfers, private Mahé island tours and cruise-ship excursions with friendly local drivers who know every beach, viewpoint and hidden cove.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-book" href="#book">BOOK NOW on Seychelles Ride →</a>
-      <a class="btn btn-ghost" href="#contact">💬 WhatsApp us</a>
+    <span class="tag">Your Island. Your Journey. Our Priority.</span>
+    <div class="tb-mid">
+      <a href="tel:+2482512345"><svg class="i"><use href="#i-phone"/></svg>+248 251 2345</a><span class="sep">|</span>
+      <a href="#"><span class="sicon s-wa" style="width:24px;height:24px"><svg><use href="#i-wa"/></svg></span>WhatsApp</a><span class="sep">|</span>
+      <a class="em" href="#"><span class="sicon s-wa" style="width:24px;height:24px"><svg><use href="#i-mail"/></svg></span>info@seychellestaxitours.sc</a>
     </div>
-
-    <form class="quick" onsubmit="event.preventDefault();alert('In the live site this opens your Seychelles Ride booking app.')">
-      <div><label>Service</label>
-        <select><option>Airport transfer</option><option>Mahé island tour</option><option>Cruise ship excursion</option><option>Luggage transfer</option></select></div>
-      <div><label>Pick-up</label><input placeholder="Airport, hotel or port"></div>
-      <div><label>Date</label><input type="date"></div>
-      <button class="btn btn-book" type="submit">BOOK NOW</button>
-    </form>
-  </div>
-</section>
-
-<div class="trust">
-  <div class="wrap">
-    <span>⭐ <b>TripAdvisor</b> reviews</span>
-    <span>📍 <b>Google</b> Business profile</span>
-    <span>✈️ Meet &amp; greet at <b>SEZ airport</b></span>
-    <span>🚢 Back to the ship <b>on time</b></span>
-    <span>🇹🇷 <b>Türkçe</b> turlar</span>
+    <div class="follow"><span>Follow us:</span>
+      <a class="sicon s-fb" href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+      <a class="sicon s-ig" href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      <a class="sicon s-yt" href="#" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+      <a class="sicon s-ta" href="#" aria-label="TripAdvisor"><svg><use href="#i-ta"/></svg></a>
+    </div>
   </div>
 </div>
 
-<section id="services">
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#"><svg><use href="#logo-palm"/></svg><span><span class="l1">Seychelles</span><span class="l2">TAXI TOURING</span></span></a>
+    <ul class="menu" id="menu">
+      <li><a class="active" href="#">⌂ Home</a></li>
+      <li><a class="dd" href="#">Airport Transfers</a><ul class="sub"><li><a href="#">Arrivals</a></li><li><a href="#">Departures</a></li><li><a href="#">Hotel to hotel</a></li></ul></li>
+      <li><a class="dd" href="#">Island Tours</a><ul class="sub"><li><a href="#">Full-day Mahé tour</a></li><li><a href="#">Half-day tours</a></li><li><a href="#">Private custom tour</a></li></ul></li>
+      <li><a class="dd" href="#">Cruise Excursions</a><ul class="sub"><li><a href="#">Shore excursions</a></li><li><a href="#">Port pick-up</a></li></ul></li>
+      <li><a class="dd" href="#"><svg class="flag"><use href="#flag-tr"/></svg>Turkish Tours</a><ul class="sub"><li><a href="#">Türkçe Turlar</a></li><li><a href="#">Instagram</a></li></ul></li>
+      <li><a href="#">Luggage Transfer</a></li>
+      <li><a class="dd" href="#">About Us</a><ul class="sub"><li><a href="#">Our story</a></li><li><a href="#">Our drivers</a></li><li><a href="#">FAQ</a></li></ul></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <a class="btn btn-teal" href="#">Book Now →</a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="bg"></div>
   <div class="wrap">
-    <div class="head">
-      <div><span class="eyebrow">What we do</span><h2>Every ride you need on Mahé</h2></div>
-      <p>One local team for your whole stay — from the moment you land to the day you fly home.</p>
-    </div>
-    <div class="grid">
-      <article class="card">
-        <div class="ph" style="background-image:url(img/airport.jpg)"><span class="tag">24/7</span></div>
-        <div class="body"><h3>Airport Transfers</h3>
-          <p>We track your flight and wait at arrivals with your name sign. Fixed prices to any hotel or villa on Mahé.</p>
-          <div class="links"><a class="more" href="#">Details →</a><a class="mini-book" href="#book">Book now</a></div></div>
-      </article>
-      <article class="card">
-        <div class="ph" style="background-image:url(img/tours.jpg)"><span class="tag">Half / full day</span></div>
-        <div class="body"><h3>Mahé Island Tours</h3>
-          <p>Private tours of beaches, viewpoints, the tea plantation, Victoria market and Creole villages — at your pace.</p>
-          <div class="links"><a class="more" href="#tours">See tours →</a><a class="mini-book" href="#book">Book now</a></div></div>
-      </article>
-      <article class="card">
-        <div class="ph" style="background-image:url(img/beach.jpg)"><span class="tag">Port Victoria</span></div>
-        <div class="body"><h3>Cruise Ship Excursions</h3>
-          <p>Pick-up right at the cruise terminal, the best of Mahé in a few hours, and back aboard with time to spare.</p>
-          <div class="links"><a class="more" href="#">Details →</a><a class="mini-book" href="#book">Book now</a></div></div>
-      </article>
-      <article class="card wide tr" id="turkce">
-        <div class="ph" style="background-image:url(img/forest.jpg)"></div>
-        <div class="body"><span class="eyebrow" style="color:#ffd7d9">Türkçe</span><h3>Seyşeller'de Türkçe Turlar</h3>
-          <p>Türk misafirlerimiz için Türkçe rehberli Mahé turları. Instagram sayfamızdan en son turlarımızı takip edin ve WhatsApp ile hemen rezervasyon yapın.</p>
-          <div class="links"><a class="more" href="#">Instagram'da takip et →</a><a class="btn btn-book" href="#book" style="padding:.6rem 1.1rem">Rezervasyon</a></div></div>
-      </article>
-      <article class="card">
-        <div class="ph" style="background-image:url(img/morne.jpg)"><span class="tag">Enquiry</span></div>
-        <div class="body"><h3>Luggage Transfer</h3>
-          <p>Checking out early or late flight? We move your bags between hotel, port and airport so you can enjoy the day.</p>
-          <div class="links"><a class="more" href="#luggage">Send enquiry →</a></div></div>
-      </article>
-    </div>
+    <h1 class="script">Explore Seychelles<br><span>with a local.</span></h1>
+    <p class="subline">Transfers • Tours • Unforgettable Experiences</p>
+    <a class="btn btn-yellow" href="#"><svg class="i" style="width:26px;height:26px"><use href="#i-cal"/></svg>Book Your Ride with Seychelles Ride →</a>
   </div>
 </section>
 
-<section class="tours" id="tours">
-  <div class="wrap">
-    <div class="head">
-      <div><span class="eyebrow">Popular on Mahé</span><h2>Private island tours</h2></div>
-      <p>Your own car and driver — stop wherever you like for photos, swims and lunch. Prices shown are examples.</p>
-    </div>
-    <div class="tour-list">
-      <div class="tour"><span class="dur">4 hours</span><h3>South Mahé Beaches</h3>
-        <ul><li>Anse Royale</li><li>Anse Intendance</li><li>Takamaka</li></ul>
-        <span class="from">from <b>€ —</b> per car</span><a class="btn btn-book" href="#book">Book</a></div>
-      <div class="tour"><span class="dur">8 hours</span><h3>Grand Mahé Tour</h3>
-        <ul><li>Victoria &amp; market</li><li>Tea plantation</li><li>Mission Ruins viewpoint</li></ul>
-        <span class="from">from <b>€ —</b> per car</span><a class="btn btn-book" href="#book">Book</a></div>
-      <div class="tour"><span class="dur">3–5 hours</span><h3>Cruise Day Special</h3>
-        <ul><li>Port pick-up</li><li>Beau Vallon</li><li>Back on board on time</li></ul>
-        <span class="from">from <b>€ —</b> per car</span><a class="btn btn-book" href="#book">Book</a></div>
-      <div class="tour"><span class="dur">3 hours</span><h3>Sunset &amp; Viewpoints</h3>
-        <ul><li>Sans Souci road</li><li>Port Glaud</li><li>Sunset beach stop</li></ul>
-        <span class="from">from <b>€ —</b> per car</span><a class="btn btn-book" href="#book">Book</a></div>
-    </div>
-  </div>
-</section>
+<div class="wrap iconbar">
+  <ul>
+    <li><a href="#"><svg><use href="#i-plane"/></svg>Airport<br>Transfers</a></li>
+    <li><a href="#"><svg><use href="#i-palm"/></svg>Island<br>Tours</a></li>
+    <li><a href="#"><svg><use href="#i-ship"/></svg>Cruise<br>Excursions</a></li>
+    <li><a class="on" href="#"><svg><use href="#i-bag"/></svg>Luggage<br>Transfer</a></li>
+    <li><a href="#"><svg><use href="#i-shield"/></svg>Safe &amp; Reliable</a></li>
+    <li><a href="#"><svg><use href="#i-people"/></svg>Private Tours</a></li>
+    <li><a href="#"><svg><use href="#i-head"/></svg>Local Service</a></li>
+  </ul>
+</div>
 
-<section id="about">
-  <div class="wrap why">
-    <div class="why-img" role="img" aria-label="Tea plantation, Mahé"></div>
+<div class="wrap cards">
+  <a class="card" href="#" style="background-image:url(img/van.jpg)"><div class="txt"><div><h3>Airport Transfers</h3><p>Arrivals, departures and hotel transfers.</p></div><span class="arrow">→</span></div></a>
+  <a class="card" href="#" style="background-image:url(img/lazio.jpg)"><div class="txt"><div><h3>Mahé Island Tours</h3><p>Discover the island's best spots.</p></div><span class="arrow">→</span></div></a>
+  <a class="card" href="#" style="background-image:url(img/cruise.jpg)"><div class="txt"><div><h3>Cruise Excursions</h3><p>Memorable shore excursions.</p></div><span class="arrow">→</span></div></a>
+  <a class="card" href="#" style="background-image:url(img/luggage.jpg)"><div class="txt"><div><h3>Luggage Transfer</h3><p>From airport to hotel and vice versa.</p></div><span class="arrow">→</span></div></a>
+  <a class="card" href="#" style="background-image:url(img/mosque.jpg)"><div class="txt"><div><h3>Turkish Tours</h3><p>Seyşeller'i Türkçe keşfedin.</p></div><span class="arrow">→</span></div></a>
+  <a class="card app" href="#"><div class="app-in">
+    <div class="t"><svg><use href="#logo-palm"/></svg><b>Seychelles Ride</b></div>
+    <p>Your ride. Your island. Your way.</p>
+    <span class="btn btn-green" style="align-self:flex-start">Book with<br>Seychelles Ride →</span>
+    <div class="phone"><div></div></div>
+  </div></a>
+</div>
+
+<div class="wrap panels">
+  <div class="panel p-lug">
+    <div class="img"></div>
     <div>
-      <span class="eyebrow">About us</span>
-      <h2>Local drivers. Island stories. Zero stress.</h2>
-      <p style="color:var(--muted);margin-top:1rem">We are a family-run taxi and touring company on Mahé. Your real story goes here — how you started, your drivers, your cars and what makes your tours special.</p>
-      <div class="points">
-        <div class="pt"><i>🚖</i><h4>Licensed &amp; insured</h4><p>Clean, air-conditioned vehicles.</p></div>
-        <div class="pt"><i>🕒</i><h4>Always on time</h4><p>Flight and ship schedules tracked.</p></div>
-        <div class="pt"><i>🗣️</i><h4>English · Français · Türkçe</h4><p>Drivers who speak your language.</p></div>
-        <div class="pt"><i>💶</i><h4>Fixed prices</h4><p>No meter surprises. Pay cash or card.</p></div>
+      <h3>Luggage Transfer Service</h3>
+      <p>Travel light and enjoy your stay! We collect and deliver your luggage anywhere in Seychelles.</p>
+      <div class="row">
+        <ul><li>Airport ↔ Hotel</li><li>Hotel ↔ Villa</li><li>Island Transfers</li></ul>
+        <a class="btn btn-yellow" href="#" style="font-size:1.1rem;padding:.6rem 1.2rem">Book Now →</a>
       </div>
     </div>
   </div>
-</section>
-
-<section id="luggage" style="padding-top:0">
-  <div class="wrap lug">
+  <div class="panel p-ig">
     <div>
-      <span class="eyebrow" style="color:#9ff0e6">Luggage transfer service</span>
-      <h2>Free your hands, enjoy your last day.</h2>
-      <p style="margin-top:1rem">Tell us where your bags are and where they need to go. We'll reply on WhatsApp or email with a price, usually within the hour.</p>
-      <p style="margin-top:1.2rem"><a class="btn btn-wa" href="#contact">💬 Ask on WhatsApp instead</a></p>
+      <div class="ig-head"><span class="ig-logo"><svg><use href="#i-ig"/></svg></span><b>Follow us on Instagram<br>@seychelles.taxi.tours</b></div>
+      <p>Discover Seychelles through stunning photos and videos.</p>
+      <a class="btn btn-ig" href="https://www.instagram.com/seychelles.taxi.tours/" target="_blank" rel="noopener">Follow Us →</a>
     </div>
-    <form class="form" onsubmit="event.preventDefault();alert('Preview only — in the live site this sends you the enquiry by email.')">
-      <div><label>Your name</label><input required></div>
-      <div><label>WhatsApp / phone</label><input></div>
-      <div class="full"><label>Email</label><input type="email"></div>
-      <div><label>Pick-up from</label><input placeholder="Hotel / villa / port"></div>
-      <div><label>Deliver to</label><input placeholder="Airport / hotel"></div>
-      <div><label>Date</label><input type="date"></div>
-      <div><label>Number of bags</label><select><option>1–2</option><option>3–4</option><option>5+</option></select></div>
-      <div class="full"><label>Notes</label><textarea placeholder="Flight number, timing, anything else"></textarea></div>
-      <div class="full"><button class="btn btn-book" style="width:100%;justify-content:center">Send luggage enquiry</button></div>
-    </form>
-  </div>
-</section>
-
-<section style="padding-top:1rem">
-  <div class="wrap">
-    <div class="head"><div><span class="eyebrow">Guest reviews</span><h2>Loved on TripAdvisor &amp; Google</h2></div>
-      <a class="btn btn-book" href="#">Read all reviews</a></div>
-    <div class="revs">
-      <div class="rev"><span class="stars">★★★★★</span><p>Your real TripAdvisor review will appear here.</p><small>Guest name · TripAdvisor</small></div>
-      <div class="rev"><span class="stars">★★★★★</span><p>Your real Google review will appear here.</p><small>Guest name · Google</small></div>
-      <div class="rev"><span class="stars">★★★★★</span><p>Your real TripAdvisor review will appear here.</p><small>Guest name · TripAdvisor</small></div>
-    </div>
-    <p class="note">Placeholders — the live site will show your actual reviews (linked to TripAdvisor and Google).</p>
-
-    <div style="margin-top:4rem;text-align:center"><span class="eyebrow">@instagram</span><h2>Follow our island days</h2></div>
-    <div class="insta">
-      <div style="background-image:url(img/hero.jpg)"></div><div style="background-image:url(img/tea.jpg)"></div>
-      <div style="background-image:url(img/beach.jpg)"></div><div style="background-image:url(img/tours.jpg)"></div>
-      <div style="background-image:url(img/forest.jpg)"></div><div style="background-image:url(img/morne.jpg)"></div>
+    <div class="ig-grid">
+      <div style="background-image:url(img/hero3.jpg)"></div><div style="background-image:url(img/beach.jpg)"></div><div style="background-image:url(img/aerial-int.jpg)"></div>
+      <div style="background-image:url(img/lazio.jpg)"></div><div style="background-image:url(img/intendance.jpg)"></div><div style="background-image:url(img/tours.jpg)"></div>
     </div>
   </div>
-</section>
-
-<section id="contact" style="padding-top:1rem">
-  <div class="wrap contact">
-    <div class="cbox">
-      <span class="eyebrow">Contact</span><h2>Ready when you land</h2>
-      <ul>
-        <li>💬 WhatsApp: +248 — — —</li>
-        <li>📞 Phone: +248 — — —</li>
-        <li>📍 Mahé, Seychelles</li>
-        <li>🕒 Available 7 days a week</li>
-      </ul>
-      <div style="display:flex;gap:.7rem;flex-wrap:wrap"><a class="btn btn-book" href="#book">BOOK NOW</a><a class="btn btn-wa" href="#">💬 WhatsApp</a></div>
-    </div>
-    <div class="map"><iframe loading="lazy" title="Map of Mahé" src="https://www.openstreetmap.org/export/embed.html?bbox=55.36%2C-4.82%2C55.58%2C-4.56&amp;layer=mapnik"></iframe></div>
+  <div class="panel p-tr">
+    <div class="h"><svg class="flag"><use href="#flag-tr"/></svg><h3>Türk Misafirlerimize Özel</h3></div>
+    <p>Türkçe rehber eşliğinde unutulmaz ada turları!</p>
+    <a class="btn btn-red" href="#">Turunuzu Rezerv Edin →</a>
+    <div class="pic"></div>
   </div>
-</section>
+</div>
+
+<div class="wrap" id="reviews">
+  <div class="sec-title"><h2>What our guests say</h2><a class="btn btn-teal" href="#" style="font-size:1rem;padding:.6rem 1.2rem">All reviews on TripAdvisor →</a></div>
+  <div class="extra">
+    <div class="rev"><span class="stars">★★★★★</span><p>Your real TripAdvisor review will show here.</p><small>Guest name · TripAdvisor</small></div>
+    <div class="rev"><span class="stars">★★★★★</span><p>Your real Google review will show here.</p><small>Guest name · Google</small></div>
+    <div class="rev"><span class="stars">★★★★★</span><p>Your real TripAdvisor review will show here.</p><small>Guest name · TripAdvisor</small></div>
+  </div>
+</div>
 
 <footer>
   <div class="wrap">
-    <div class="fgrid">
-      <div><h4>Seychelles Taxi Tours</h4><p style="font-size:.95rem">Airport transfers, island tours and cruise excursions on Mahé.</p>
-        <div class="socials">
-          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
-          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7c-.1-1.6-.4-3-1.6-4.3S17.6 1.1 16 1C14.4.9 9.6.9 8 1 6.4 1.1 5 1.4 3.7 2.7S2.1 5.4 2 7c-.1 1.6-.1 6.4 0 8 .1 1.6.4 3 1.6 4.3S6.4 20.9 8 21c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.3-1.6s1.5-2.7 1.6-4.3c.1-1.7.1-6.4 0-8.1z"/></svg></a>
-          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6c0-.9.6-1 1-1h3V1h-4c-3.3 0-4 2.4-4 4v3H7v4h3v11h4V12h3.4l.6-4h-4z"/></svg></a>
-          <a href="#" aria-label="TripAdvisor"><svg viewBox="0 0 24 24"><path d="M12 6c-2.4 0-4.8.6-6.8 1.9H1.5l1.5 1.7A4.8 4.8 0 0 0 6.9 18a4.8 4.8 0 0 0 3.4-1.4L12 18.5l1.7-1.9A4.8 4.8 0 1 0 21 9.6l1.5-1.7h-3.7C16.8 6.6 14.4 6 12 6zM6.9 16.2a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm10.2 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM6.9 11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zm10.2 0a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a>
-          <a href="#" aria-label="Google Business"><svg viewBox="0 0 24 24"><path d="M21.6 10.2H12v3.9h5.5c-.5 2.5-2.6 3.9-5.5 3.9a6 6 0 1 1 3.9-10.6l2.9-2.9A10 10 0 1 0 12 22c5 0 9.6-3.6 9.6-10 0-.6-.1-1.2-.2-1.8z"/></svg></a>
-        </div></div>
-      <div><h4>Services</h4><ul><li><a href="#">Airport Transfers</a></li><li><a href="#">Mahé Island Tours</a></li><li><a href="#">Cruise Excursions</a></li><li><a href="#">Luggage Transfer</a></li><li><a href="#turkce">Türkçe Turlar</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="#about">About Us</a></li><li><a href="#contact">Contact</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
-      <div><h4>Book</h4><ul><li><a href="#book">Seychelles Ride app</a></li><li><a href="#">WhatsApp booking</a></li></ul></div>
+    <div class="f1">
+      <a class="logo" href="#"><svg><use href="#logo-palm"/></svg><span><span class="l1">Seychelles</span><span class="l2">TAXI TOURING</span></span></a>
+      <nav class="flinks"><a href="#">Home</a><a href="#">Airport Transfers</a><a href="#">Island Tours</a><a href="#">Cruise Excursions</a><a href="#">Turkish Tours</a><a href="#">Luggage Transfer</a><a href="#">About Us</a><a href="#reviews">Reviews</a><a href="#">FAQ</a><a href="#">Contact</a></nav>
+      <div class="fmeta">
+        <span><svg class="i"><use href="#i-pin"/></svg>Mahé, Seychelles</span>
+        <span><svg class="i"><use href="#i-globe"/></svg>www.seychellestaxitours.sc</span>
+        <div class="fsoc">
+          <a class="sicon s-fb" href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+          <a class="sicon s-ig" href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+          <a class="sicon s-yt" href="#" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+          <a class="sicon s-ta" href="#" aria-label="TripAdvisor"><svg><use href="#i-ta"/></svg></a>
+        </div>
+      </div>
     </div>
-    <p class="credits">Preview photos: Wikimedia Commons — Aerial of Beau Vallon &amp; View point Beau Vallon (CC BY 2.0, Flickr uploads), Air Seychelles plane at SEZ (CC BY 2.0), Anse Source d'Argent (CC BY-SA 4.0), Morne Seychellois NP (CC BY-SA 3.0/4.0). Your own photos will replace these.</p>
+    <div class="ftag"><span>Local drivers. Private journeys. Island memories.</span></div>
+    <p class="credits">Preview photos from Wikimedia Commons: Anse Intendance, Anse Lazio, Beau Vallon (CC BY 2.0); Anse Source d'Argent (CC BY-SA 4.0); Mercedes-Benz Vito Tourer (CC BY-SA 4.0); MSC Splendida (CC BY-SA 2.0); suitcase with labels (CC BY 2.0); Blue Mosque Istanbul (CC BY 4.0). Your own photos will replace these.</p>
   </div>
 </footer>
 
-<a class="wa-float" href="#contact" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
-<div class="mbar"><a class="btn btn-wa" href="#contact">💬 WhatsApp</a><a class="btn btn-book" href="#book">BOOK NOW</a></div>
+<a class="wa-float" href="#" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<div class="mbar"><a class="btn btn-green" href="#"><svg class="i"><use href="#i-wa"/></svg>WhatsApp</a><a class="btn btn-yellow" href="#">Book Now →</a></div>
 
 </body>
 </html>
